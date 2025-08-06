@@ -1,33 +1,29 @@
+# Bubble Sort Algorithm in Java 🔄
 
-# Learner Phase Application 📚
-
-This Java console program determines a learner's education phase based on their grade input.
+This Java console application demonstrates the Bubble Sort algorithm — a simple sorting technique that orders elements in an array from smallest to largest.
 
 ---
 
 ## 🧠 What It Does
 
-- Prompts the user to enter a child's name, age, and grade.
-- Based on the numeric grade, assigns one of these phases:
-  - Foundation Phase (Grades 0 to 3)
-  - Intermediate Phase (Grades 4 to 7)
-  - High School (Grades 8 to 12)
-- Displays the learner’s details along with the assigned phase.
-- Handles invalid grades gracefully.
+- Uses the Bubble Sort algorithm to sort an array of integers.
+- Repeatedly compares and swaps adjacent elements if they are in the wrong order.
+- Stops early if the array is already sorted to optimize performance.
+- Prints the sorted array to the console.
 
 ---
 
 ## 🛠 Technologies Used
 
 - Java
-- `Scanner` class for user input
-- Conditional statements (`if-else`) for logic
+- Basic arrays and loops
+- Conditional statements
 
 ---
 
 ## 📦 How to Run
 
-1. Save the code in a file named `PpaFa1.java`.
+1. Save the code in a file named `BubbleSortExample.java`.
 2. Compile:
    ```bash
-   javac PpaFa1.java
+   javac BubbleSortExample.java
